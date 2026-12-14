@@ -8,8 +8,8 @@ baseurl: ""
 url: "https://scir0cc0.github.io"
 
 github_username: Scir0cc0
-# Add your LinkedIn handle (the part after linkedin.com/in/) to show a link in the footer:
-# linkedin_username: your-handle
+# LinkedIn handle (the part after linkedin.com/in/), shown in the footer:
+linkedin_username: robert-murray-b7a8515
 
 theme: minima
 plugins:
