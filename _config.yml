@@ -1,0 +1,28 @@
+title: Scir0cc0 | Security Notes
+description: >-
+  Hands-on security writeups from my Hopper's Roppers coursework and TryHackMe rooms,
+  written from a defender's point of view: what the attacker did, what would have
+  stopped it, and how a SOC would see it.
+# Leave baseurl empty for a Scir0cc0.github.io repo. For a project repo, set it to "/<repo-name>".
+baseurl: ""
+url: "https://scir0cc0.github.io"
+
+github_username: Scir0cc0
+# Add your LinkedIn handle (the part after linkedin.com/in/) to show a link in the footer:
+# linkedin_username: your-handle
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:title/
+show_excerpts: true
+
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
+  - scripts/
+  - _templates/
